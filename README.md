@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=220&section=header&text=Hi%20There%2C%20I%27m%20Aditya&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20Developer%20%7C%20Agentic%20AI%20%26%20Applied%20NLP&descAlignY=55&descSize=18" width="100%"/>
+<h1>Hi there, I'm Aditya 👋</h1>
+
+<h3>Machine Learning Developer · Agentic AI &amp; Applied NLP</h3>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+multi-agent+LangChain+%2F+LangGraph+pipelines;RAG+%2B+Voice+AI+%2B+Meeting+Intelligence;Founding+Engineer+%40+Cognify+Systems;350%2B+DSA+problems+solved+%F0%9F%94%A5" alt="Typing SVG" />
@@ -114,9 +116,3 @@ I'm a final-year B.Tech (Computer Science, Data Science) student at JSS Academy 
 </div>
 
 <br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=120&section=footer" width="100%"/>
-
-</div>
