@@ -20,7 +20,7 @@ I'm a final-year B.Tech (Computer Science, Data Science) student at JSS Academy 
 
 - 🤖 **Focus:** multi-agent systems (LangChain / LangGraph), RAG, speech and NLP pipelines
 - 🚀 **Shipped:** MinuteMind, a meeting-intelligence tool that saves **30+ minutes of review per meeting** across 15+ meetings
-- 🎙️ **Latest:** Vocalyze AI, a multimodal speech and interview coach (FastAPI, Next.js, MediaPipe, Rust)
+- 🎙️ **Latest:** Vocalyze AI, a multimodal speech and interview coach (FastAPI, Next.js, MediaPipe); I built the AI Interview and Feynman modes
 - 🧮 **Problem solving:** 350+ DSA problems solved; team ML project selected for the internal round of Smart India Hackathon
 - 🔎 **Open to:** AI / ML engineering internships and entry-level roles
 - 💬 **Ask me about:** RAG pipelines, LangGraph agents, Whisper-based audio pipelines, shipping LLM apps
@@ -46,9 +46,9 @@ I'm a final-year B.Tech (Computer Science, Data Science) student at JSS Academy 
     <td width="50%" valign="top">
       <h3>🎙️ Vocalyze AI</h3>
       <b>Multimodal speech &amp; interview coach</b> (final-year team project, deployed)<br><br>
-      Records a practice session and returns scored coaching feedback across multiple modes (Impromptu, AI Interview, ELI5).<br><br>
-      <b>My role:</b> built the in-browser MediaPipe vision pipeline (478 face landmarks) and a stitcher that aligns gaze, Whisper word timestamps and acoustic events on one timeline. Wrote a <b>Rust</b> pitch-extraction extension (<b>12.5 s → 43 ms, ~290× faster</b>) and a 61-test unit suite.<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>Rust</code> <code>MediaPipe</code> <code>Groq Whisper</code> <code>Mistral AI</code> <code>Docker</code><br><br>
+      Records a practice session and returns scored coaching feedback across several modes (Impromptu, AI Interview, Feynman / ELI5).<br><br>
+      <b>My role:</b> the <b>AI Interview</b> and <b>Feynman (ELI5)</b> modes. For the interview: resume-driven questions found on the web with Tavily, adaptive grading with Groq (Llama 3.3 70B), and in-browser <b>MediaPipe</b> video analysis (478 face landmarks) merged with speech timestamps into one timeline.<br><br>
+      <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>MediaPipe</code> <code>Groq</code> <code>Tavily</code> <code>Whisper</code> <code>Docker</code><br><br>
       <a href="https://varta-ai-frontend.onrender.com/">🔗 Live demo</a> ·
       <a href="https://github.com/ag22042008/Vocalyze-AI">💻 Code</a>
     </td>
