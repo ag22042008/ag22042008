@@ -16,7 +16,7 @@
 
 ## 💫 About Me
 
-I build agentic AI and RAG systems in Python and ship them as real products. I'm a **Founding Engineer at Cognify Systems** (since January 2026) and a final-year B.Tech student in Computer Science (Data Science) at JSS Academy of Technical Education, Noida.
+I build agentic AI and RAG systems in Python and ship them as real products. I'm a **  Engineer at Cognify Systems** (since January 2026) and a final-year B.Tech student in Computer Science (Data Science) at JSS Academy of Technical Education, Noida.
 
 - 🤖 **What I work on:** multi-agent pipelines (LangChain, LangGraph), RAG, and speech and vision pipelines (Whisper, MediaPipe)
 - 🚀 **What I've shipped:** a meeting-intelligence tool used across 15+ meetings, a deployed multi-agent research pipeline, and the AI Interview and Feynman modes of a multimodal speech coach
