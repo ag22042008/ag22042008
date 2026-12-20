@@ -5,7 +5,7 @@
 <h3>Machine Learning Developer · Agentic AI &amp; Applied NLP</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+multi-agent+LangChain+%2F+LangGraph+pipelines;RAG+%2B+Voice+AI+%2B+Meeting+Intelligence;Founding+Engineer+%40+Cognify+Systems;350%2B+DSA+problems+solved+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+multi-agent+LangChain+%2F+LangGraph+pipelines;RAG+%2B+Voice+AI+%2B+Meeting+Intelligence;Engineer+%40+Cognify+Systems;350%2B+DSA+problems+solved+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=ag22042008&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="profile views"/>
