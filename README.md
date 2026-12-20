@@ -5,7 +5,7 @@
 <h3>Machine Learning Developer · Agentic AI &amp; Applied NLP</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+multi-agent+LangChain+%2F+LangGraph+pipelines;RAG+%2B+Voice+AI+%2B+Meeting+Intelligence;Engineer+%40+Cognify+Systems;350%2B+DSA+problems+solved+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Building+multi-agent+LangChain+%2F+LangGraph+pipelines;RAG+%2B+Voice+AI+%2B+Meeting+Intelligence;FoundingEngineer+%40+Cognify+Systems;350%2B+DSA+problems+solved+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=ag22042008&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="profile views"/>
@@ -16,7 +16,7 @@
 
 ## 💫 About Me
 
-I build agentic AI and RAG systems in Python and ship them as real products. I'm a **  Engineer at Cognify Systems** (since January 2026) and a final-year B.Tech student in Computer Science (Data Science) at JSS Academy of Technical Education, Noida.
+I build agentic AI and RAG systems in Python and ship them as real products. I'm a ** Founding  Engineer at Cognify Systems** (since January 2026) and a final-year B.Tech student in Computer Science (Data Science) at JSS Academy of Technical Education, Noida.
 
 - 🤖 **What I work on:** multi-agent pipelines (LangChain, LangGraph), RAG, and speech and vision pipelines (Whisper, MediaPipe)
 - 🚀 **What I've shipped:** a meeting-intelligence tool used across 15+ meetings, a deployed multi-agent research pipeline, and the AI Interview and Feynman modes of a multimodal speech coach
